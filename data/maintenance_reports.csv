@@ -1,0 +1,4 @@
+Report_ID,Reported_Timestamp,Feeder_ID,Actual_Latitude,Actual_Longitude,Fault_Type
+R001,2026-10-01T05:10:00,F01,31.247772,75.695478,Simulated conductor breakage
+R002,2026-10-01T12:10:00,F02,31.263372,75.698782,Simulated line damage
+R003,2026-10-02T03:10:00,F03,31.274687,75.693302,Simulated conductor breakage

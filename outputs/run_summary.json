@@ -1,0 +1,20 @@
+{
+  "sensor_records": 20736,
+  "anomaly_records": 117,
+  "clustered_anomaly_records": 117,
+  "noise_records": 0,
+  "predicted_incident_zones": 3,
+  "maintenance_reports": 3,
+  "matched_pairs": 3,
+  "metrics": {
+    "predicted_zones": 3,
+    "maintenance_reports": 3,
+    "matched_pairs": 3,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "mean_localization_error_km": 2.471001824174375e-05,
+    "match_radius_km": 0.5,
+    "time_tolerance_minutes": 60
+  }
+}

@@ -1,0 +1,24 @@
+[theme]
+base = "light"
+primaryColor = "#123C5A"
+backgroundColor = "#EDF0F3"
+secondaryBackgroundColor = "#E2E7EC"
+textColor = "#17202B"
+borderColor = "#D3D9E0"
+baseRadius = "0.375rem"
+# Named colours used by badges and coloured text (feeder chips, match status)
+blueColor = "#1F6E8C"
+violetColor = "#6B4E9B"
+greenColor = "#2F8F5B"
+orangeColor = "#B86E00"
+redColor = "#B3261E"
+grayColor = "#5B6877"
+
+[theme.sidebar]
+backgroundColor = "#F8F9FB"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
